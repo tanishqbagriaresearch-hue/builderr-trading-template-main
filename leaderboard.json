@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-04T21:20:22Z",
+  "generated_at_utc": "2026-12-05T03:17:24Z",
   "as_of_market_date": "2026-12-04",
   "round_start": "2026-06-02",
   "start_cash": 100000.0,
@@ -8,17 +8,17 @@
     {
       "name": "vol-target",
       "label": "reference",
-      "equity": 99662.21,
-      "pnl": -337.79,
+      "equity": 99664.26,
+      "pnl": -335.74,
       "ret": -0.0034,
       "trades": 14
     },
     {
       "name": "sector-rotation",
       "label": "reference",
-      "equity": 97823.4,
-      "pnl": -2176.6,
-      "ret": -0.0218,
+      "equity": 97826.16,
+      "pnl": -2173.84,
+      "ret": -0.0217,
       "trades": 11
     },
     {
@@ -32,24 +32,24 @@
     {
       "name": "dual-momentum-rotation",
       "label": "house \u00b7 all-weather",
-      "equity": 95584.96,
-      "pnl": -4415.04,
-      "ret": -0.0442,
+      "equity": 95597.5,
+      "pnl": -4402.5,
+      "ret": -0.044,
       "trades": 5
     },
     {
       "name": "opu",
       "label": "round 1 \u00b7 entrant",
-      "equity": 93614.43,
-      "pnl": -6385.57,
-      "ret": -0.0639,
+      "equity": 93623.78,
+      "pnl": -6376.22,
+      "ret": -0.0638,
       "trades": 53
     },
     {
       "name": "drawdown-momentum",
       "label": "house \u00b7 the bar to beat",
-      "equity": 93238.67,
-      "pnl": -6761.33,
+      "equity": 93239.75,
+      "pnl": -6760.25,
       "ret": -0.0676,
       "trades": 124
     },
@@ -64,16 +64,16 @@
     {
       "name": "harsimran",
       "label": "round 1 \u00b7 entrant",
-      "equity": 88149.08,
-      "pnl": -11850.92,
+      "equity": 88149.22,
+      "pnl": -11850.78,
       "ret": -0.1185,
       "trades": 324
     },
     {
       "name": "robert",
       "label": "round 1 \u00b7 entrant",
-      "equity": 87775.27,
-      "pnl": -12224.73,
+      "equity": 87776.5,
+      "pnl": -12223.5,
       "ret": -0.1222,
       "trades": 173
     },
@@ -96,8 +96,8 @@
     {
       "name": "mohit",
       "label": "round 1 \u00b7 entrant",
-      "equity": 72842.05,
-      "pnl": -27157.95,
+      "equity": 72843.59,
+      "pnl": -27156.41,
       "ret": -0.2716,
       "trades": 160
     },
