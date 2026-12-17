@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-17T02:02:36Z",
-  "as_of_market_date": "2026-12-15",
+  "generated_at_utc": "2026-12-17T18:12:42Z",
+  "as_of_market_date": "2026-12-17",
   "round_start": "2026-06-02",
   "start_cash": 100000.0,
   "note": "Live Round 1 \u2014 every agent started with a $100,000 paper account on June 2, same data and fills for everyone, refreshed each market day. The final winner is risk-adjusted (see rules), so no one wins on a single lucky bet.",
@@ -8,105 +8,105 @@
     {
       "name": "vol-target",
       "label": "reference",
-      "equity": 98171.12,
-      "pnl": -1828.88,
-      "ret": -0.0183,
+      "equity": 99378.25,
+      "pnl": -621.75,
+      "ret": -0.0062,
       "trades": 14
     },
     {
       "name": "sankeerth",
       "label": "round 1 \u00b7 entrant",
-      "equity": 95823.02,
-      "pnl": -4176.98,
-      "ret": -0.0418,
+      "equity": 95832.28,
+      "pnl": -4167.72,
+      "ret": -0.0417,
       "trades": 123
     },
     {
       "name": "sector-rotation",
       "label": "reference",
-      "equity": 93984.94,
-      "pnl": -6015.06,
-      "ret": -0.0602,
+      "equity": 94517.83,
+      "pnl": -5482.17,
+      "ret": -0.0548,
       "trades": 11
     },
     {
       "name": "drawdown-momentum",
       "label": "house \u00b7 the bar to beat",
-      "equity": 92375.58,
-      "pnl": -7624.42,
-      "ret": -0.0762,
-      "trades": 127
-    },
-    {
-      "name": "dual-momentum-rotation",
-      "label": "house \u00b7 all-weather",
-      "equity": 88395.37,
-      "pnl": -11604.63,
-      "ret": -0.116,
-      "trades": 14
+      "equity": 92905.81,
+      "pnl": -7094.19,
+      "ret": -0.0709,
+      "trades": 133
     },
     {
       "name": "opu",
       "label": "round 1 \u00b7 entrant",
-      "equity": 88391.93,
-      "pnl": -11608.07,
-      "ret": -0.1161,
-      "trades": 55
+      "equity": 89962.4,
+      "pnl": -10037.6,
+      "ret": -0.1004,
+      "trades": 57
+    },
+    {
+      "name": "dual-momentum-rotation",
+      "label": "house \u00b7 all-weather",
+      "equity": 89769.51,
+      "pnl": -10230.49,
+      "ret": -0.1023,
+      "trades": 14
+    },
+    {
+      "name": "ai-momentum-basket",
+      "label": "house \u00b7 aggressive",
+      "equity": 89079.57,
+      "pnl": -10920.43,
+      "ret": -0.1092,
+      "trades": 14
     },
     {
       "name": "harsimran",
       "label": "round 1 \u00b7 entrant",
-      "equity": 87947.59,
-      "pnl": -12052.41,
-      "ret": -0.1205,
+      "equity": 87868.13,
+      "pnl": -12131.87,
+      "ret": -0.1213,
       "trades": 330
     },
     {
       "name": "robert",
       "label": "round 1 \u00b7 entrant",
-      "equity": 86744.09,
-      "pnl": -13255.91,
-      "ret": -0.1326,
-      "trades": 176
-    },
-    {
-      "name": "ai-momentum-basket",
-      "label": "house \u00b7 aggressive",
-      "equity": 84638.4,
-      "pnl": -15361.6,
-      "ret": -0.1536,
-      "trades": 13
+      "equity": 87042.14,
+      "pnl": -12957.86,
+      "ret": -0.1296,
+      "trades": 179
     },
     {
       "name": "shyam",
       "label": "round 1 \u00b7 entrant",
-      "equity": 80062.41,
-      "pnl": -19937.59,
-      "ret": -0.1994,
+      "equity": 80324.72,
+      "pnl": -19675.28,
+      "ret": -0.1968,
       "trades": 90
     },
     {
       "name": "zaid",
       "label": "round 1 \u00b7 entrant",
-      "equity": 78390.53,
-      "pnl": -21609.47,
-      "ret": -0.2161,
+      "equity": 78566.95,
+      "pnl": -21433.05,
+      "ret": -0.2143,
       "trades": 213
     },
     {
       "name": "siddu",
       "label": "round 1 \u00b7 entrant",
-      "equity": 71466.37,
-      "pnl": -28533.63,
-      "ret": -0.2853,
+      "equity": 71712.46,
+      "pnl": -28287.54,
+      "ret": -0.2829,
       "trades": 271
     },
     {
       "name": "mohit",
       "label": "round 1 \u00b7 entrant",
-      "equity": 70350.47,
-      "pnl": -29649.53,
-      "ret": -0.2965,
+      "equity": 71284.47,
+      "pnl": -28715.53,
+      "ret": -0.2872,
       "trades": 160
     },
     {
