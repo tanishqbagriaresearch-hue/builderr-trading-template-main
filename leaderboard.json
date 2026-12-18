@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-17T22:40:46Z",
-  "as_of_market_date": "2026-12-17",
+  "generated_at_utc": "2026-12-18T18:00:26Z",
+  "as_of_market_date": "2026-12-18",
   "round_start": "2026-06-02",
   "start_cash": 100000.0,
   "note": "Live Round 1 \u2014 every agent started with a $100,000 paper account on June 2, same data and fills for everyone, refreshed each market day. The final winner is risk-adjusted (see rules), so no one wins on a single lucky bet.",
@@ -8,106 +8,106 @@
     {
       "name": "vol-target",
       "label": "reference",
-      "equity": 99467.93,
-      "pnl": -532.07,
-      "ret": -0.0053,
+      "equity": 99636.44,
+      "pnl": -363.56,
+      "ret": -0.0036,
       "trades": 14
     },
     {
       "name": "sankeerth",
       "label": "round 1 \u00b7 entrant",
-      "equity": 95854.22,
-      "pnl": -4145.78,
-      "ret": -0.0415,
+      "equity": 95980.87,
+      "pnl": -4019.13,
+      "ret": -0.0402,
       "trades": 123
     },
     {
       "name": "sector-rotation",
       "label": "reference",
-      "equity": 94705.04,
-      "pnl": -5294.96,
-      "ret": -0.0529,
+      "equity": 95245.36,
+      "pnl": -4754.64,
+      "ret": -0.0475,
       "trades": 11
     },
     {
       "name": "drawdown-momentum",
       "label": "house \u00b7 the bar to beat",
-      "equity": 92896.38,
-      "pnl": -7103.62,
-      "ret": -0.071,
+      "equity": 93105.6,
+      "pnl": -6894.4,
+      "ret": -0.0689,
       "trades": 133
-    },
-    {
-      "name": "dual-momentum-rotation",
-      "label": "house \u00b7 all-weather",
-      "equity": 89970.32,
-      "pnl": -10029.68,
-      "ret": -0.1003,
-      "trades": 14
     },
     {
       "name": "opu",
       "label": "round 1 \u00b7 entrant",
-      "equity": 89889.78,
-      "pnl": -10110.22,
-      "ret": -0.1011,
+      "equity": 91213.51,
+      "pnl": -8786.49,
+      "ret": -0.0879,
       "trades": 57
+    },
+    {
+      "name": "dual-momentum-rotation",
+      "label": "house \u00b7 all-weather",
+      "equity": 91036.63,
+      "pnl": -8963.37,
+      "ret": -0.0896,
+      "trades": 14
     },
     {
       "name": "ai-momentum-basket",
       "label": "house \u00b7 aggressive",
-      "equity": 89212.41,
-      "pnl": -10787.59,
-      "ret": -0.1079,
+      "equity": 90158.22,
+      "pnl": -9841.78,
+      "ret": -0.0984,
       "trades": 13
     },
     {
       "name": "harsimran",
       "label": "round 1 \u00b7 entrant",
-      "equity": 87864.25,
-      "pnl": -12135.75,
-      "ret": -0.1214,
-      "trades": 330
+      "equity": 87853.86,
+      "pnl": -12146.14,
+      "ret": -0.1215,
+      "trades": 331
     },
     {
       "name": "robert",
       "label": "round 1 \u00b7 entrant",
-      "equity": 87115.07,
-      "pnl": -12884.93,
-      "ret": -0.1288,
-      "trades": 179
+      "equity": 87339.07,
+      "pnl": -12660.93,
+      "ret": -0.1266,
+      "trades": 182
     },
     {
       "name": "shyam",
       "label": "round 1 \u00b7 entrant",
-      "equity": 80455.19,
-      "pnl": -19544.81,
-      "ret": -0.1954,
+      "equity": 80856.48,
+      "pnl": -19143.52,
+      "ret": -0.1914,
       "trades": 90
     },
     {
       "name": "zaid",
       "label": "round 1 \u00b7 entrant",
-      "equity": 78592.53,
-      "pnl": -21407.47,
-      "ret": -0.2141,
-      "trades": 213
-    },
-    {
-      "name": "siddu",
-      "label": "round 1 \u00b7 entrant",
-      "equity": 71737.82,
-      "pnl": -28262.18,
-      "ret": -0.2826,
-      "trades": 271
+      "equity": 78155.14,
+      "pnl": -21844.86,
+      "ret": -0.2184,
+      "trades": 212
     },
     {
       "name": "mohit",
       "label": "round 1 \u00b7 entrant",
-      "equity": 71407.51,
-      "pnl": -28592.49,
-      "ret": -0.2859,
+      "equity": 71911.12,
+      "pnl": -28088.88,
+      "ret": -0.2809,
       "trades": 160
+    },
+    {
+      "name": "siddu",
+      "label": "round 1 \u00b7 entrant",
+      "equity": 71904.04,
+      "pnl": -28095.96,
+      "ret": -0.281,
+      "trades": 272
     },
     {
       "name": "sumegh",
