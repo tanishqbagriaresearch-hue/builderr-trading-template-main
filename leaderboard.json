@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-18T21:37:50Z",
+  "generated_at_utc": "2026-12-19T01:01:33Z",
   "as_of_market_date": "2026-12-18",
   "round_start": "2026-06-02",
   "start_cash": 100000.0,
@@ -8,8 +8,8 @@
     {
       "name": "vol-target",
       "label": "reference",
-      "equity": 99728.65,
-      "pnl": -271.35,
+      "equity": 99728.66,
+      "pnl": -271.34,
       "ret": -0.0027,
       "trades": 14
     },
@@ -64,8 +64,8 @@
     {
       "name": "harsimran",
       "label": "round 1 \u00b7 entrant",
-      "equity": 87851.96,
-      "pnl": -12148.04,
+      "equity": 87851.97,
+      "pnl": -12148.03,
       "ret": -0.1215,
       "trades": 331
     },
@@ -88,8 +88,8 @@
     {
       "name": "zaid",
       "label": "round 1 \u00b7 entrant",
-      "equity": 78176.25,
-      "pnl": -21823.75,
+      "equity": 78176.26,
+      "pnl": -21823.74,
       "ret": -0.2182,
       "trades": 212
     },
@@ -104,8 +104,8 @@
     {
       "name": "siddu",
       "label": "round 1 \u00b7 entrant",
-      "equity": 71916.24,
-      "pnl": -28083.76,
+      "equity": 71916.23,
+      "pnl": -28083.77,
       "ret": -0.2808,
       "trades": 272
     },
